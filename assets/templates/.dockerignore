@@ -1,0 +1,13 @@
+.git
+.gitignore
+.idea/
+.vscode/
+*.iml
+.DS_Store
+target/
+!target/*.jar
+src/
+pom.xml
+mvnw
+mvnw.cmd
+.mvn/
